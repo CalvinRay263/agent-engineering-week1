@@ -9,6 +9,7 @@ dependencies = [
     "openai>=3.55.1",
     "pydantic>=2.14.3",
     "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
 ]
 
 [project.scripts]

@@ -1,5 +1,6 @@
 # Python-generated files
 __pycache__/
+*.pyc
 *.py[oc]
 build/
 dist/
@@ -13,3 +14,8 @@ wheels/
 .env
 .env.*
 !.env.example
+
+# Others
+*.log
+.cursor/
+.vscode/
